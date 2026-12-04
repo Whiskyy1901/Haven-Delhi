@@ -48,7 +48,8 @@ public class CameraShake : MonoBehaviour
 
     public static void Shake(float amount)
     {
-        Instance._currentShake = Mathf.Min(Instance._maxShake, Instance._currentShake + amount);
+        
+            Instance._currentShake = Mathf.Min(Instance._maxShake, Instance._currentShake + amount);
     }
 
     public static void ZoomPop(float amount)
@@ -94,6 +95,7 @@ public class CameraShake : MonoBehaviour
         float y = Mathf.PerlinNoise(t, _noiseSeedY) * 2f - 1f;
         transform.position = _followPosition + new Vector3(x, y, 0f) * _currentShake;
 
-        _currentShake *= Mathf.Exp(-_shakeDecay * Time.deltaTime);
+        if(_target != null)
+            _currentShake *= Mathf.Exp(-_shakeDecay * Time.deltaTime);
     }
 }

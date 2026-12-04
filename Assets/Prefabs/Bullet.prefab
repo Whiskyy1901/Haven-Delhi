@@ -111,6 +111,11 @@ MonoBehaviour:
     m_Bits: 128
   _radius: 0.25
   _bounceCooldown: 0.1
+  _enemyLayer:
+    serializedVersion: 2
+    m_Bits: 8
+  _homingRadius: 10
+  _turnSpeed: 100
   _playerTouched: 0
   _touchedColour: {r: 0.68867916, g: 1, b: 0.7906452, a: 1}
 --- !u!114 &5041207733569894222

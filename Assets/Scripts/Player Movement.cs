@@ -19,6 +19,8 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private float _dashCooldown = 0.6f;
     [SerializeField] private float _fovPop = 10f;
     [SerializeField] private float _shake = 2f;
+
+    private Animator animator;
     
     private Vector2 _lastDirection = Vector2.down;
     private bool _dashQueued;
@@ -41,14 +43,26 @@ public class PlayerMovement : MonoBehaviour
         _dashAction = InputSystem.actions.FindAction("Dash");
 
         _rb = GetComponent<Rigidbody2D>();
+
         _rb.gravityScale = 0;
         _rb.freezeRotation = true;
+    }
+    void Start()
+    {
+        animator = GetComponent<Animator>();
+
+
     }
 
     private void Update()
     {
         if (_isTakingInput)
             _moveDir = _moveAction.ReadValue<Vector2>();
+            float x = _moveDir.x;
+            float y = _moveDir.y;
+
+            animator.SetFloat("Moveup", y);
+            animator.SetFloat("Moveright", x);
 
         _currentSpeed = _moveSpeed * _moveSpeedMultiplier;
 

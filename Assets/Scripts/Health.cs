@@ -44,7 +44,7 @@ public class Health : MonoBehaviour
       else
       {
          _currentHealth -= Damage;
-         //PlayParticlesAndAudio(_source, _damageSound, _damageParticles);
+         PlaySound(_source, _damageSound);
          CameraShake.Shake(10);
       }
 
@@ -58,7 +58,7 @@ public class Health : MonoBehaviour
    private void Death()
    {
       _isDead = true;
-      //PlayParticlesAndAudio(_source, _deathSound, _deathParticles);
+      PlaySound(_source, _deathSound);
       Destroy(this.gameObject);
       if (this.gameObject.CompareTag("Player"))
          SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex); 
@@ -66,8 +66,8 @@ public class Health : MonoBehaviour
 
    private void Update()
    {
-      //if (_isDead && !_source.isPlaying && !_deathParticles.IsAlive(true))
-      //Destroy(gameObject);  
+      if (_isDead && !_source.isPlaying && !_deathParticles.IsAlive(true))
+      Destroy(gameObject);  
    }
 
    private void PlayParticlesAndAudio(AudioSource source, AudioClip audioClip, ParticleSystem particles)
@@ -76,5 +76,12 @@ public class Health : MonoBehaviour
       
       source.PlayOneShot(audioClip);
       particles.Play();
+   }
+   private void PlaySound(AudioSource source, AudioClip audioClip)
+   {
+      if(audioClip == null ) return;
+      
+      source.PlayOneShot(audioClip);
+      
    }
 }

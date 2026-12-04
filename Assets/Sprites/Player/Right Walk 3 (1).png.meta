@@ -1,19 +1,10 @@
 fileFormatVersion: 2
-guid: 97fd92f473dc2764488663e943b8a8dc
+guid: e19aba060948c8545b6be1e4c26b50ab
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -3910815189730960634
-    second: Left Walk 2_0
-  - first:
-      213: 612137735512895753
-    second: Left Walk 2_1
-  - first:
-      213: -7660687048602569059
-    second: Left Walk 2_2
-  - first:
-      213: -7753610949403302069
-    second: Left Walk 2_3
+      213: 2526156190577897
+    second: Right Walk 3 (1)_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -51,16 +42,16 @@ TextureImporter:
     mipBias: 0
     wrapU: 1
     wrapV: 1
-    wrapW: 1
+    wrapW: 0
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 2
+  spriteMode: 1
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 500
+  spritePixelsToUnits: 800
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -135,13 +126,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Left Walk 2_0
+      name: Right Walk 3 (1)_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 906
-        height: 1175
+        width: 1234
+        height: 1194
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -150,74 +141,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 60b52e92e4ef9b9c0800000000000000
-      internalID: -3910815189730960634
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Left Walk 2_1
-      rect:
-        serializedVersion: 2
-        x: 829
-        y: 967
-        width: 6
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 901bbd6f600ce7800800000000000000
-      internalID: 612137735512895753
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Left Walk 2_2
-      rect:
-        serializedVersion: 2
-        x: 334
-        y: 120
-        width: 7
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d96bb94a7b5cfa590800000000000000
-      internalID: -7660687048602569059
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Left Walk 2_3
-      rect:
-        serializedVersion: 2
-        x: 503
-        y: 2
-        width: 12
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b47ac320ce3a56490800000000000000
-      internalID: -7753610949403302069
+      spriteID: 9e4f2629689f80000800000000000000
+      internalID: 2526156190577897
       vertices: []
       indices: 
       edges: []
@@ -226,7 +151,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 
@@ -235,11 +160,7 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable:
-      Left Walk 2_0: -3910815189730960634
-      Left Walk 2_1: 612137735512895753
-      Left Walk 2_2: -7660687048602569059
-      Left Walk 2_3: -7753610949403302069
+    nameFileIdTable: {}
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
